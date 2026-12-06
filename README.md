@@ -237,3 +237,9 @@ dropped during a reload; removing an application from the config makes it answer
 - `diameter reload` adding a *new* application logs a warning: already-connected peers only learn it
   at the next capabilities exchange, so reconnect them (or restart FreeSWITCH). Unloading and
   loading the module again in one process is refused (freeDiameter can't re-initialise); restart FreeSWITCH.
+
+## Project
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md)
+
+Licensed under GPL-3.0-or-later, see [LICENSE](LICENSE). Copyright (C) 2026 Protocol Hermit.

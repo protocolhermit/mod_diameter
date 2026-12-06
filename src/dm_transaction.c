@@ -1,4 +1,6 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
  * mod_diameter - Diameter interface module for FreeSWITCH
  *
  * Copyright (C) 2026 Protocol Hermit protocolhermit@gmail.com
